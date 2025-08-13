@@ -7,3 +7,5 @@ Projeto criado com intuito de aprendizado em questões apenas visuais, sem qualq
 -CSS
 
 ## Como rodar o projeto
+
+Como pagina web mesmo, executando o arquivo index.html.
